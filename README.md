@@ -78,27 +78,27 @@ These results represent predicted genetic determinants and do not establish phen
 | Prokka | Genome annotation |
 | AMRFinderPlus | AMR screening |
 
-## Repository Structure
-
-```text
 ecoli-amr-comparative-genomics/
 │
 ├── data/
-│   └── Reference genome FASTA
+│   ├── GCA_000005845.2_ASM584v2_genomic.fna
+│   └── README.md
 │
 ├── docs/
 │   ├── README.md
 │   ├── methodology.md
-│   └── comparative_analysis.md
+│   ├── comparative_analysis.md
+│   ├── references.md
+│   ├── final_scientific_report.md
+│   ├── Figure1_bioinformatics_workflow.png
+│   ├── Figure2_genome_length_comparison.png
+│   └── Figure3_AMR_determinants.png
 │
-├── result/
-│   ├── fastqc/
-│   ├── quast/
-│   ├── prokka/
-│   └── amr/
-│
-└── README.md
-```
+└── result/
+    ├── amr/
+    ├── fastqc/
+    ├── prokka/
+    └── quast/
 
 ## Limitations
 
