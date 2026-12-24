@@ -1,1 +1,41 @@
-empty
+# Project Documentation
+
+This folder contains the scientific documentation for the project:
+
+**Comparative Genomic Analysis of Antibiotic Resistance in *Escherichia coli***
+
+## Documentation Files
+
+### 1. Methodology
+`methodology.md`
+
+Describes the complete bioinformatics workflow, including:
+- Data collection from NCBI
+- Sequencing read quality assessment using FastQC
+- Genome assembly using SPAdes
+- Assembly assessment using QUAST
+- Genome annotation using Prokka
+- AMR screening using AMRFinderPlus
+
+### 2. Comparative Analysis
+`comparative_analysis.md`
+
+Presents the comparative results of the reference strain *E. coli* K-12 MG1655 and clinical isolate 2026HL-01765, including:
+- Genome assembly statistics
+- Genome annotation features
+- Predicted AMR-associated genes and mutations
+- Scientific interpretation
+- Study limitations and conclusion
+
+## Study Samples
+
+| Sample | Description |
+|---|---|
+| E. coli K-12 MG1655 | Reference genome |
+| 2026HL-01765 | Clinical isolate |
+
+## Purpose
+
+These documents provide the methodology, results and scientific interpretation of the comparative genomic analysis.
+
+
