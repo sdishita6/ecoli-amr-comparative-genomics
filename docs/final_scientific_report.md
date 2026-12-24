@@ -256,11 +256,11 @@ The observed differences provide a basis for further investigation of genomic va
 
 The study demonstrates how whole-genome sequencing and bioinformatics tools can be combined to investigate antimicrobial resistance in *E. coli*.
 
-The reference genome provided a baseline for comparison. Its single-contig assembly and absence of matching AMRFinderPlus hits made it useful for contrasting the clinical isolate.
+The reference genome provided a baseline for comparison. Its complete single-contig assembly and absence of matching AMRFinderPlus hits under the selected database and analysis settings provided a baseline for comparison with the clinical isolate.
 
 The clinical isolate showed multiple resistance-associated determinants, including blaNDM-5, blaCMY-2, blaTEM-1, and blaOXA-1. The presence of blaNDM-5 is particularly relevant because it encodes a metallo-beta-lactamase associated with carbapenem resistance.
 
-Mutations in gyrA and parC are associated with quinolone resistance mechanisms. The identification of tet(B), sul1, and dfrA-family genes also indicates the presence of determinants associated with other antibiotic classes.
+Point mutations identified in gyrA (S83L and D87N), parC (S80I), and parE (S458A) are associated with quinolone resistance mechanisms. The identification of tet(B), sul1, and dfrA-family genes also indicates the presence of determinants associated with other antibiotic classes.
 
 However, the presence of a resistance-associated gene or mutation does not always establish clinical resistance. Gene expression, genetic context, additional mutations, and laboratory susceptibility results can influence the actual phenotype.
 
@@ -270,7 +270,7 @@ The findings should therefore be interpreted as genomic evidence of potential re
 
 1. The study used one clinical isolate and one reference strain; therefore, the findings cannot represent the entire *E. coli* population.
 2. The clinical genome was a draft assembly containing multiple contigs.
-3. FastQC identified some warning and failure flags in the reverse reads.
+3. FastQC reported some warning and failure flags in the reverse reads, although the per-base sequence quality passed. These observations should be considered when interpreting downstream results.
 4. AMRFinderPlus results represent genotypic predictions.
 5. Phenotypic antibiotic susceptibility testing (AST) was not available for validation.
 6. The clinical Prokka summary contained generic organism labels because genus, species, and strain parameters were not specified in that run.
@@ -287,6 +287,7 @@ The clinical isolate 2026HL-01765 contained multiple antimicrobial resistance-as
 These findings demonstrate the usefulness of comparative genomics for preliminary identification of potential antimicrobial resistance determinants in bacterial genomes.
 
 Further validation using phenotypic antibiotic susceptibility testing and additional clinical isolates would strengthen the conclusions.
+The clinical isolate also contained multiple resistance-associated determinants, including blaNDM-5, blaCMY-2, blaTEM-1, and blaOXA-1, highlighting its potential multidrug resistance profile. However, phenotypic resistance remains to be confirmed through AST.
 
 ## 8. Future Scope
 
