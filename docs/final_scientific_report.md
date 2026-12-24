@@ -14,7 +14,7 @@ Antimicrobial resistance (AMR) is a major global health concern that reduces the
 
 The study involved whole-genome sequencing data retrieval, quality assessment, genome assembly, assembly evaluation, genome annotation, and antimicrobial resistance determinant identification. The clinical isolate was analysed using FastQC, SPAdes, QUAST, Prokka, and AMRFinderPlus. The reference genome was also evaluated and annotated to provide a comparative baseline.
 
-AMRFinderPlus detected multiple antimicrobial resistance-associated genes and point mutations in the clinical isolate, including **blaNDM-5, blaCMY-2, blaTEM-1, blaOXA-1, tet(B), sul1, gyrA mutations, and other resistance-associated determinants**. No matching AMR determinants were detected in the reference strain under the database and settings used.
+A total of 21 result entries were identified, including antibiotic resistance-associated determinants and one biocide/stress-associated determinant (qacEdelta1).
 
 The findings demonstrate the application of comparative genomics for identifying potential antimicrobial resistance determinants in bacterial genomes. These genomic predictions require phenotypic validation through antibiotic susceptibility testing.
 
@@ -194,6 +194,7 @@ The assembly represented a draft genome consisting of multiple contigs rather th
 | Repeat regions | 2 |
 
 Prokka was configured with a minimum contig length of 200 bp, whereas the QUAST report used a 500 bp threshold for its principal assembly statistics. Therefore, the reported contig counts and assembly lengths are not directly interchangeable.
+The N50, N90, L50, and L90 values are based on the QUAST assembly statistics using the 500 bp minimum contig threshold.
 
 ### 3.3 Antimicrobial resistance analysis
 
@@ -226,6 +227,7 @@ The identified determinants included:
 | qacEdelta1 | Quaternary ammonium compound-associated stress determinant |
 
 The qacEdelta1 finding is a biocide/stress-associated determinant and should not be counted as an antibiotic resistance gene.
+qacEdelta1 is associated with quaternary ammonium compound resistance and is classified as a stress/biocide-associated determinant rather than an antibiotic resistance gene. The ble determinant is associated with bleomycin resistance.
 
 ### 3.4 Reference strain AMR analysis
 
@@ -251,6 +253,7 @@ The reference strain had a single-contig genome assembly, whereas the clinical i
 The clinical isolate also showed multiple antimicrobial resistance-associated genes and point mutations that were not detected in the reference strain.
 
 The observed differences provide a basis for further investigation of genomic variation and antimicrobial resistance in clinical *E. coli*.
+Genome length values are reported using the complete reference genome length and the clinical assembly's all-contig length. Therefore, these values should be interpreted with consideration of the different assembly characteristics.
 
 ## 5. Discussion
 
@@ -275,6 +278,7 @@ The findings should therefore be interpreted as genomic evidence of potential re
 5. Phenotypic antibiotic susceptibility testing (AST) was not available for validation.
 6. The clinical Prokka summary contained generic organism labels because genus, species, and strain parameters were not specified in that run.
 7. Assembly statistics from QUAST and Prokka were generated using different minimum contig-length thresholds.
+8. Differences in predicted CDS counts may reflect genomic variation as well as assembly fragmentation and annotation-related difference
 
 ## 7. Conclusion
 
