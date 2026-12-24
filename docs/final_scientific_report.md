@@ -323,3 +323,16 @@ Further validation using phenotypic antibiotic susceptibility testing and additi
 ---
 
 **End of Report**
+
+---
+
+## Scientific Figures
+
+### Figure 1: Bioinformatics Workflow
+![Bioinformatics Workflow](Figure1_bioinformatics_workflow.png)
+
+### Figure 2: Genome Length Comparison
+![Genome Length Comparison](Figure2_genome_length_comparison.png)
+
+### Figure 3: AMR Determinants
+![AMR Determinants](Figure3_AMR_determinants.png)
