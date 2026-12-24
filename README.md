@@ -114,7 +114,12 @@ This comparative genomic analysis identified differences in genome assembly char
 
 The results demonstrate the application of bioinformatics tools in investigating antimicrobial resistance at the genomic level.
 
+
 ## Project Status
 
-Bioinformatics analysis and initial documentation completed.
+Genome assembly, quality assessment, genome annotation, and antimicrobial resistance gene detection have been completed for the selected reference strain and clinical E. coli isolate.
+
+Comparative genomic analysis and scientific documentation have been prepared.
+
+AMR findings represent genomic predictions and do not establish phenotypic antibiotic susceptibility.
 
